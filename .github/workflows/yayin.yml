@@ -1,0 +1,34 @@
+name: Yayın
+# istek.json içindeki dosyaları (kısa ömürlü linkler) indirir, özetini denetler, sürüme koyar. İsteği keskin-nisanci/araclar/yayinla.sh yazar.
+on:
+  push:
+    branches: [main]
+    paths: [istek.json]
+permissions:
+  contents: write
+concurrency:
+  group: yayin
+jobs:
+  yayin:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sürüme koy
+        run: |
+          set -euo pipefail
+          N=$(jq '.dosyalar|length' istek.json)
+          for i in $(seq 0 $((N-1))); do
+            f() { jq -r ".dosyalar[$i].$1" istek.json; }
+            AD=$(f ad); ET=$(f etiket); [[ $AD =~ ^[A-Za-z0-9._-]+$ && $ET =~ ^[A-Za-z0-9._-]+$ ]]
+            curl -fsSL --retry 4 -o "/tmp/$AD" "$(f url)"
+            echo "$(f sha)  /tmp/$AD" | sha256sum -c -
+            if ! gh release view "$ET" > /dev/null 2>&1; then
+              if [ "$(f en_yeni)" = true ]; then gh release create "$ET" --title "$(f baslik)" --notes "Telefona indir: **keskin-nisanci.apk**. Sonraki güncellemeler oyunun içinden gelir." --latest
+              else gh release create "$ET" --title "$(f baslik)" --notes "Oyunun kendisi kullanır, elle indirmene gerek yok." --prerelease; fi
+            fi
+            gh release upload "$ET" "/tmp/$AD" --clobber
+          done
