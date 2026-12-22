@@ -1,21 +1,36 @@
 {
+<<<<<<< Updated upstream
  "surum": "4.9",
+=======
+ "surum": "5.0",
+>>>>>>> Stashed changes
  "dosyalar": [
   {
    "etiket": "guncel",
    "en_yeni": false,
    "baslik": "Oyun içi güncellemeler",
+<<<<<<< Updated upstream
    "ad": "yama_40_41.zip",
    "url": "https://release-assets.githubusercontent.com/github-production-release-asset/1500541910/32098782-c08d-4ed6-bb9e-0bde688f67ce?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-22T20%3A18%3A43Z&rscd=attachment%3B+filename%3Dyama_40_41.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-22T19%3A17%3A57Z&ske=2026-12-22T20%3A18%3A43Z&sks=b&skv=2018-11-09&sig=TvkdlIhUzDHvZLlZu8zPXuno7U3Sgnc6UMS7riLODfE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzk2NzkyMCwibmJmIjoxNzk3OTY3NjIwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.fLbtEBHOHddjTEH15KelKFM73A1sgDikkI3cReWjqsI&response-content-disposition=attachment%3B%20filename%3Dyama_40_41.zip&response-content-type=application%2Foctet-stream",
    "sha": "169fb1f598491d9c19e462f714ce79c26922be2a0f52cb2b49a150d866b99339"
+=======
+   "ad": "yama_40_42.zip",
+   "url": "https://release-assets.githubusercontent.com/github-production-release-asset/1500541910/62f61acd-5caa-482f-aae0-01a4ef2affdc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-22T20%3A27%3A34Z&rscd=attachment%3B+filename%3Dyama_40_42.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-22T19%3A26%3A37Z&ske=2026-12-22T20%3A27%3A34Z&sks=b&skv=2018-11-09&sig=ZeR9on5Mnrt%2BtueWWRcgZOSJpGgZM4khGim2OwJvPpQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzk3MDAyNywibmJmIjoxNzk3OTY4MjI3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.VVyEtQCR-PbLm9rcZ83KOZy6gGXMwGARSVzElsWE81E&response-content-disposition=attachment%3B%20filename%3Dyama_40_42.zip&response-content-type=application%2Foctet-stream",
+   "sha": "ed417b1fea8389fe489e47a3a4fd86aad68e7b61ad44ec723e32086240bc2cb5"
+>>>>>>> Stashed changes
   },
   {
    "etiket": "guncel",
    "en_yeni": false,
    "baslik": "Oyun içi güncellemeler",
    "ad": "surum.json",
+<<<<<<< Updated upstream
    "url": "https://release-assets.githubusercontent.com/github-production-release-asset/1500541910/4631c83f-d352-4417-afb0-767c605c9271?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-22T20%3A25%3A39Z&rscd=attachment%3B+filename%3Dsurum.json&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-22T19%3A25%3A13Z&ske=2026-12-22T20%3A25%3A39Z&sks=b&skv=2018-11-09&sig=y5hQYMi1slBNIrnT%2Bpy5%2BUc8DizpgB26G%2F4zrmXz%2Bjo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzk2NzkyMCwibmJmIjoxNzk3OTY3NjIwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.fLbtEBHOHddjTEH15KelKFM73A1sgDikkI3cReWjqsI&response-content-disposition=attachment%3B%20filename%3Dsurum.json&response-content-type=application%2Foctet-stream",
    "sha": "636e2672b9688d51bb56accff51a7958b4fed64272a6d038611e1a36f94ae59e"
+=======
+   "url": "https://release-assets.githubusercontent.com/github-production-release-asset/1500541910/9656e003-57e8-4b13-bc9b-44355e39e121?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-22T20%3A32%3A58Z&rscd=attachment%3B+filename%3Dsurum.json&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-22T19%3A32%3A06Z&ske=2026-12-22T20%3A32%3A58Z&sks=b&skv=2018-11-09&sig=Cu35YmGfIJv8rTRqQMpf3wcQrpL5E%2FerfIB25eVqEOM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzk2ODUyNywibmJmIjoxNzk3OTY4MjI3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.cqVP8rW3xL7AIST7k6S13JW59E7sLEVpoufSe76Hs60&response-content-disposition=attachment%3B%20filename%3Dsurum.json&response-content-type=application%2Foctet-stream",
+   "sha": "4c461effe6ad0bacf8d231f6589af3f47bf7d52616a135d8249867298beb5453"
+>>>>>>> Stashed changes
   }
  ]
 }
