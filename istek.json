@@ -1,21 +1,21 @@
 {
- "surum": "5.2",
+ "surum": "5.3",
  "dosyalar": [
   {
    "etiket": "guncel",
    "en_yeni": false,
    "baslik": "Oyun içi güncellemeler",
-   "ad": "yama_40_44.zip",
-   "url": "https://release-assets.githubusercontent.com/github-production-release-asset/1500541910/ee467887-f533-4857-ba98-c36560ae0cbb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-28T21%3A30%3A18Z&rscd=attachment%3B+filename%3Dyama_40_44.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-28T20%3A29%3A43Z&ske=2026-12-28T21%3A30%3A18Z&sks=b&skv=2018-11-09&sig=ZM5db0%2FoRZKwttTDLbAFX58tvsmP3wBwoTmXpazgCYU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODQ5MDQxNSwibmJmIjoxNzk4NDkwMTE1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.110uv-nr-hM2RWyzytMfovP5cWlFYNQ_mAFE3WxYhnM&response-content-disposition=attachment%3B%20filename%3Dyama_40_44.zip&response-content-type=application%2Foctet-stream",
-   "sha": "849a6771740e53cd4771c0f873baf3c82275a7e1515a50f5aff06a6b867db441"
+   "ad": "yama_40_45.zip",
+   "url": "https://release-assets.githubusercontent.com/github-production-release-asset/1500541910/d9b754b2-53cd-4646-80d1-33d060e7a7e2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-28T23%3A32%3A27Z&rscd=attachment%3B+filename%3Dyama_40_45.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-28T22%3A32%3A08Z&ske=2026-12-28T23%3A32%3A27Z&sks=b&skv=2018-11-09&sig=Mgq9RLQSOSpggG1ped4TBQuHsOv4UYCNGSqpdGV9ky8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODQ5ODQyNiwibmJmIjoxNzk4NDk4MTI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.dCUdbFxMzIgYxyGQOXuedpHlK8_ubiD_X8ZnqsYPH2E&response-content-disposition=attachment%3B%20filename%3Dyama_40_45.zip&response-content-type=application%2Foctet-stream",
+   "sha": "384ebea5bd8cf5c5e1cc1b44d1918a3e32a9a54ab14c26c42e138f695df16f67"
   },
   {
    "etiket": "guncel",
    "en_yeni": false,
    "baslik": "Oyun içi güncellemeler",
    "ad": "surum.json",
-   "url": "https://release-assets.githubusercontent.com/github-production-release-asset/1500541910/ec7ed412-07bb-4b17-9ae9-99356151a5ff?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-28T21%3A29%3A53Z&rscd=attachment%3B+filename%3Dsurum.json&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-28T20%3A29%3A41Z&ske=2026-12-28T21%3A29%3A53Z&sks=b&skv=2018-11-09&sig=8FAisWzes%2Fbzvol2bo5R35rkyXuitLBLhlqzt2ym%2BH0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODQ5MDQxNSwibmJmIjoxNzk4NDkwMTE1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.110uv-nr-hM2RWyzytMfovP5cWlFYNQ_mAFE3WxYhnM&response-content-disposition=attachment%3B%20filename%3Dsurum.json&response-content-type=application%2Foctet-stream",
-   "sha": "0cd1514f3c213977b0a6ed1076d4a6c51611fa0b38b30fd34bacb2250c17037b"
+   "url": "https://release-assets.githubusercontent.com/github-production-release-asset/1500541910/e58b7909-7285-4920-92ce-fe1ae5bbe893?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-28T23%3A34%3A12Z&rscd=attachment%3B+filename%3Dsurum.json&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-28T22%3A33%3A26Z&ske=2026-12-28T23%3A34%3A12Z&sks=b&skv=2018-11-09&sig=s%2BFK3lOLn58HiAPkQe77SBg0Onotz58j58uLL1Uyzyo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODQ5ODQyNiwibmJmIjoxNzk4NDk4MTI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.dCUdbFxMzIgYxyGQOXuedpHlK8_ubiD_X8ZnqsYPH2E&response-content-disposition=attachment%3B%20filename%3Dsurum.json&response-content-type=application%2Foctet-stream",
+   "sha": "f84cd0b7bca4fed5661b8b888366318d6c37427b09c2b9a74bf1d6394283dd12"
   }
  ]
 }
